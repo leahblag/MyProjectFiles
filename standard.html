@@ -2,57 +2,87 @@
 <html lang="en-US">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>My Course Center | Standard Dashboard</title>
-    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="container">
-            <h1>MySUNYEmpire</h1>
-        </div>
-    </header>
-
+    <!-- Project Navigation -->
     <nav class="project-nav">
         <h2>My Project Navigation</h2>
-        <ul>
-            <li><a href="index.html">Introduction</a></li>
-            <li><a href="standard.html" class="active">Standard Dashboard</a></li>
-            <li><a href="customized.html">Customized Dashboard</a></li>
-            <li><a href="preferences.html">Design Preferences</a></li>
-        </ul>
+
+            <div class="nav-scroll">
+                <ul>
+                    <li id="project-start">
+                        <a href="index.html">Introduction</a>
+                    </li>
+                    <li>
+                        <a href="standard.html" class="active">Standard Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="customized.html">Customized Dashboard</a>
+                    </li>
+                    <li id="project-end">
+                        <a href="preferences.html">Design Preferences</a>
+                    </li>
+                </ul>
+            </div>
     </nav>
 
+
+    <!-- Brightspace Navigation -->
     <nav class="course-nav">
-        <h2>Brightspace Navigation</h2>
-        <ul>
-            <li><a href="#">My Home</a></li>
-            <li><a href="#">Library</a></li>
-            <li><a href="#">Student Support</a></li>
-            <li><a href="#">Policies</a></li>
-            <li><a href="#">MySUNYEmpire</a></li>
-            <li><a href="#">Help</a></li>
-        </ul>
+        <h2>Brightspace</h2>
+
+            <div class="nav-scroll">
+                <ul>
+                    <li id="course-start">
+                        <a href="#">My Home</a>
+                    </li>
+                    <li>
+                        <a href="#">Library</a>
+                    </li>
+                    <li>
+                        <a href="#">Student Support</a>
+                    </li>
+                    <li>
+                        <a href="#">Policies</a>
+                    </li>
+                    <li>
+                        <a href="#">MySUNYEmpire</a>
+                    </li>
+                    <li id="course-end">
+                        <a href="#">Help</a>
+                    </li>
+                </ul>
+            </div>
     </nav>
 
-    <main>
 
-        <section>
+    <main class="container">
+
+        <!-- Banner Image -->
+        <div class="banner">
+            <img src="imgs/image.svg"
+                 alt="SUNY Empire course dashboard banner">
+        </div>
+
+        <section class="dashboard-section">
             <h2>SUNY Empire Announcements</h2>
             <p>There are no announcements to display.</p>
         </section>
 
-        <section>
+        <section class="dashboard-section">
             <h2>Student Training</h2>
             <p>Student training and resources.</p>
         </section>
 
-        <section>
+        <section class="dashboard-section">
             <h2>My Courses</h2>
 
-            <nav>
+            <nav class="course-filters">
                 <ul>
                     <li><a href="#">All</a></li>
                     <li><a href="#">Pinned</a></li>
@@ -61,38 +91,48 @@
                 </ul>
             </nav>
 
-            <article>
-                <a href="inft1005.html">
-                    <img src="https://placehold.co/300x150" alt="Placeholder image for Introduction to Web Publishing">
-                    <h3>Introduction to Web Publishing</h3>
-                </a>
-                <p>INFT-1005-01 | Fall 2026</p>
-                <p>99+ notifications</p>
-            </article>
+            <div class="course-grid">
 
-            <article>
-                <img src="https://placehold.co/300x150" alt="Placeholder image for Writing for Digital Media">
-                <h3>Writing for Digital Media</h3>
-                <p>COMM-2010-01 | Fall 2026</p>
-                <p>99+ notifications</p>
-            </article>
+                <article class="course-card">
+                    <a href="inft1005 standard.html">
+                        <img src="imgs/image.jpg"
+                             alt="Introduction to Web Publishing course">
+                        <h3>Introduction to Web Publishing</h3>
+                    </a>
+                    <p>INFT-1005-01 | Fall 2026</p>
+                    <p>99+ notifications</p>
+                </article>
 
-            <article>
-                <img src="https://placehold.co/300x150" alt="Placeholder image for Internship">
-                <h3>Internship</h3>
-                <p>DIGA-4998-T02 | Fall 2026</p>
-                <p>99+ notifications</p>
-            </article>
+                <article class="course-card">
+                    <img src="imgs\image (1).jpg"
+                         alt="Writing for Digital Media course">
+                    <h3>Writing for Digital Media</h3>
+                    <p>COMM-2010-01 | Fall 2026</p>
+                    <p>99+ notifications</p>
+                </article>
 
-            <p><a href="#">View All Courses</a></p>
+                <article class="course-card">
+                    <img src="imgs\image (2).jpg"
+                         alt="Internship course">
+                    <h3>Internship</h3>
+                    <p>DIGA-4998-T02 | Fall 2026</p>
+                    <p>99+ notifications</p>
+                </article>
+
+            </div>
+
+            <p class="view-courses">
+                <a href="#">View All Courses</a>
+            </p>
 
         </section>
 
     </main>
 
+
     <footer>
         <div class="container">
-            <p>My Course Center</p>
+            <p>My Course Center | Standard Dashboard</p>
         </div>
     </footer>
 
